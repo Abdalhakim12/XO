@@ -55,8 +55,9 @@ body {
   }
   .game {
     width: 95%;
+    margin-top: 100px;
   }
-  #tilte {
-    width: 100%;
+  #title {
+    width: 212%;
   }
 }
