@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui;
+  font-size: 50px;
+}
+
+.game {
+  width: 650px;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+  color: white;
+  font-weight: 600;
+}
+
+#title {
+  background-color: crimson;
+  padding: 5px 0;
+  margin: 5px 0;
+}
+
+#title span {
+  color: orange;
+}
+
+.squares {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  column-gap: 5px;
+  row-gap: 5px;
+}
+
+.square {
+  width: 212px;
+  height: 180px;
+  background-color: crimson;
+  text-align: center;
+  font-size: 110px;
+}
+
+.square:hover {
+  background-color: black;
+  cursor: pointer;
+}
+
+@media (max-width: 575.98px) {
+  body {
+    overflow: hidden;
+  }
+  .game {
+    width: 95%;
+  }
+  #tilte {
+    width: 100%;
+  }
+}
