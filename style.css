@@ -42,6 +42,9 @@ body {
   background-color: crimson;
   text-align: center;
   font-size: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .square:hover {
@@ -55,9 +58,11 @@ body {
   }
   .game {
     width: 95%;
+    margin: auto;
+
     margin-top: 100px;
   }
   #title {
-    width: 212%;
+    width: 165%;
   }
 }
